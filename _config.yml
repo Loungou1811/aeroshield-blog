@@ -1,0 +1,10 @@
+title: AeroShield — Cold Weather Ops Notes
+description: One winter-ops cockpit use case explained every day. Holdover time, cold-temperature altimetry, fuel freezing, de-icing walkarounds and contaminated runway checks.
+lang: en
+url: https://loungou1811.github.io
+og_image: https://loungou1811.github.io/aeroshield-blog/assets/og-card.png
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+theme: minima
+permalink: /:year/:month/:day/:title.html
